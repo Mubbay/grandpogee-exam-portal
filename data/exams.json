@@ -1,0 +1,40 @@
+[
+  {
+    "id": "6c0afa02-96c1-4726-a775-f670a15515f3",
+    "title": "Mathematics",
+    "subject": "Mathematics",
+    "className": "JSS1",
+    "date": "2026-05-27",
+    "startTime": "18:35",
+    "duration": 60,
+    "totalScore": 60,
+    "status": "completed",
+    "createdBy": "64094af7-bc00-4724-acc8-1609b9719e1f",
+    "createdByName": "Mubarak",
+    "createdAt": "2026-05-27T17:32:44.164Z",
+    "questionCount": 1,
+    "shuffleQuestions": true,
+    "instructions": "",
+    "session": "2025/2026",
+    "term": "3rd Term"
+  },
+  {
+    "id": "3048d555-0521-4f69-a5a6-9395a4c44157",
+    "title": "English",
+    "subject": "English Language",
+    "className": "JSS1",
+    "date": "2026-05-28",
+    "startTime": "14:48",
+    "duration": 10,
+    "totalScore": 100,
+    "status": "active",
+    "createdBy": "64094af7-bc00-4724-acc8-1609b9719e1f",
+    "createdByName": "Mubarak",
+    "createdAt": "2026-05-28T13:47:19.162Z",
+    "questionCount": 1,
+    "shuffleQuestions": true,
+    "instructions": "",
+    "session": "2025/2026",
+    "term": "3rd Term"
+  }
+]

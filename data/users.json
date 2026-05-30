@@ -1,0 +1,33 @@
+[
+  {
+    "id": "417fe3f7-0b44-466e-b601-718471cf1437",
+    "username": "admin",
+    "email": "admin@grandpogee.com",
+    "password": "$2b$12$f1XzOXW1qJRlAZA.DPx9EelYWeD6WtgZG3kOyUZBcWlG7E7P.WNbu",
+    "fullName": "System Administrator",
+    "role": "admin",
+    "isVerified": true,
+    "createdAt": "2026-05-27T16:52:48.035Z"
+  },
+  {
+    "id": "fe61bbee-9552-4844-a52b-a28dbcac9243",
+    "username": "mubarak",
+    "email": "abdulazeezmubarakadinoyi@gmail.com",
+    "password": "$2b$12$JnG3TDaKfbhavZDCOliwye4jF.ozX/W/mHVttbfICmD9wwhfi.Zae",
+    "fullName": "Mubarak Abdulazeez",
+    "role": "staff",
+    "isVerified": true,
+    "verificationToken": "7479d96e-cd3c-409f-b051-a7b363d8def7",
+    "createdAt": "2026-05-27T17:07:13.969Z"
+  },
+  {
+    "id": "64094af7-bc00-4724-acc8-1609b9719e1f",
+    "username": "Ozovehe",
+    "email": "abdulazeezmubarakozovehe@gmail.com",
+    "password": "$2b$12$E.TtgXeZY8SsOca4Gui5wucOS9q8J7XsyY0UfjHYhiHjmAwMdqYzm",
+    "fullName": "Mubarak",
+    "role": "staff",
+    "isVerified": true,
+    "createdAt": "2026-05-27T17:27:47.321Z"
+  }
+]

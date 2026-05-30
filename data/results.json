@@ -1,0 +1,21 @@
+[
+  {
+    "id": "9513c395-d286-42aa-8753-b113899cf95d",
+    "examId": "3048d555-0521-4f69-a5a6-9395a4c44157",
+    "examTitle": "English",
+    "subject": "English Language",
+    "className": "JSS1",
+    "studentName": "Abdulazeez Aliyat",
+    "studentClass": "JSS1",
+    "answers": {
+      "58d64ff7-e674-4485-82cb-18d4d202ed21": "A"
+    },
+    "score": 100,
+    "totalScore": 100,
+    "percentage": 100,
+    "submittedAt": "2026-05-28T13:49:13.889Z",
+    "timeSpent": 34,
+    "session": "2025/2026",
+    "term": "3rd Term"
+  }
+]

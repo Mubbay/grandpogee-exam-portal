@@ -1,0 +1,29 @@
+[
+  {
+    "id": "58d64ff7-e674-4485-82cb-18d4d202ed21",
+    "examId": "3048d555-0521-4f69-a5a6-9395a4c44157",
+    "questionNumber": 1,
+    "type": "objective",
+    "questionText": "what is my name",
+    "imageUrl": "",
+    "options": [
+      {
+        "label": "A",
+        "value": "mubarak"
+      },
+      {
+        "label": "B",
+        "value": "abdulazeez"
+      },
+      {
+        "label": "C",
+        "value": "david"
+      },
+      {
+        "label": "D",
+        "value": ""
+      }
+    ],
+    "correctAnswer": "A"
+  }
+]

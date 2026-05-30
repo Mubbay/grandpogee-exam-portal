@@ -1,0 +1,14 @@
+{
+  "schoolName": "Grand Apogee Academy",
+  "portalName": "Grand Apogee Academy Exam Portal",
+  "logoUrl": "",
+  "primaryColor": "#6366f1",
+  "accentColor": "#f5a623",
+  "smtpEmail": "",
+  "smtpPassword": "",
+  "smtpHost": "smtp.gmail.com",
+  "smtpPort": 587,
+  "currentSession": "2025/2026",
+  "currentTerm": "1st Term",
+  "customSubjects": []
+}
